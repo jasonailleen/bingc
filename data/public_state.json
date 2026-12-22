@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22 12:47:45 (UTC+8)",
-  "as_of_date": "2026-12-21",
+  "generated_at": "2026-12-22 15:26:39 (UTC+8)",
+  "as_of_date": "2026-12-22",
   "inception_date": "2024-08-01",
   "nav_anchor_date": "2026-12-18",
   "nav_anchor_value": 165.20514991238053,
@@ -14,8 +14,8 @@
       "region": "台灣",
       "asset_class": "大盤ETF",
       "norm_units": 1.1474858713,
-      "weight": 0.633589,
-      "last_price": 93.1500015258789,
+      "weight": 0.625872,
+      "last_price": 90.44999694824219,
       "last_fx": 1.0
     },
     {
@@ -26,9 +26,9 @@
       "region": "美國",
       "asset_class": "科技ETF",
       "norm_units": 0.0141142174,
-      "weight": 0.301385,
-      "last_price": 109.05999755859375,
-      "last_fx": 33.03099822998047
+      "weight": 0.30848,
+      "last_price": 109.47000122070312,
+      "last_fx": 33.10900115966797
     },
     {
       "symbol": "SMH",
@@ -38,9 +38,9 @@
       "region": "美國",
       "asset_class": "半導體ETF",
       "norm_units": 0.0007057109,
-      "weight": 0.065026,
-      "last_price": 470.6099853515625,
-      "last_fx": 33.03099822998047
+      "weight": 0.065648,
+      "last_price": 465.92999267578125,
+      "last_fx": 33.10900115966797
     }
   ],
   "unit_cash": [
@@ -54,7 +54,7 @@
       "currency": "USD",
       "norm_units": 0.0,
       "weight": 0.0,
-      "last_fx": 33.03099822998047
+      "last_fx": 33.10900115966797
     }
   ],
   "benchmarks_config": [
@@ -8735,15 +8735,22 @@
         "VOO": 139.42854400946484,
         "QQQ": 150.6145672930793
       }
+    },
+    {
+      "date": "2026-12-22",
+      "nav": 165.83289424050528,
+      "daily_ret": -0.017012118590879366,
+      "fx": 33.10900115966797,
+      "cash_weight": 0.0,
+      "price_contrib_pct": -0.017878549053056733,
+      "fx_contrib_pct": 0.0008664304621774119,
+      "benchmarks": {
+        "0050.TW": 211.99403414494822,
+        "VT": 138.00146982925048,
+        "VOO": 139.450443285307,
+        "QQQ": 150.63822349617908
+      }
     }
   ],
-  "live_snapshot": {
-    "updated_at": "2026-12-22 12:47:45 (UTC+8)",
-    "live_fx_usd": 33.086,
-    "live_nav_index": 165.9619184596987,
-    "live_day_ret": -0.01624731710528593,
-    "live_mtd_ret": -0.027961236880678753,
-    "live_ytd_ret": 0.3405692905327862,
-    "live_total_twr": 0.659619184596987
-  }
+  "live_snapshot": null
 }
