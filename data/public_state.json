@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23 12:49:49 (UTC+8)",
-  "as_of_date": "2026-12-22",
+  "generated_at": "2026-12-23 15:25:34 (UTC+8)",
+  "as_of_date": "2026-12-23",
   "inception_date": "2024-08-01",
   "nav_anchor_date": "2026-12-18",
   "nav_anchor_value": 165.20514991238053,
@@ -14,8 +14,8 @@
       "region": "台灣",
       "asset_class": "大盤ETF",
       "norm_units": 1.1474858713,
-      "weight": 0.625872,
-      "last_price": 90.44999694824219,
+      "weight": 0.616858,
+      "last_price": 87.05000305175781,
       "last_fx": 1.0
     },
     {
@@ -26,7 +26,7 @@
       "region": "美國",
       "asset_class": "科技ETF",
       "norm_units": 0.0141142174,
-      "weight": 0.30848,
+      "weight": 0.315912,
       "last_price": 109.47000122070312,
       "last_fx": 33.10900115966797
     },
@@ -38,7 +38,7 @@
       "region": "美國",
       "asset_class": "半導體ETF",
       "norm_units": 0.0007057109,
-      "weight": 0.065648,
+      "weight": 0.06723,
       "last_price": 465.92999267578125,
       "last_fx": 33.10900115966797
     }
@@ -8750,15 +8750,22 @@
         "VOO": 139.450443285307,
         "QQQ": 150.63822349617908
       }
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 161.93144928178324,
+      "daily_ret": -0.0235263635516354,
+      "fx": 33.10900115966797,
+      "cash_weight": 0.0,
+      "price_contrib_pct": -0.023526363551635544,
+      "fx_contrib_pct": 0.0,
+      "benchmarks": {
+        "0050.TW": 205.04534799191325,
+        "VT": 138.3914515076636,
+        "VOO": 139.84451965271919,
+        "QQQ": 151.06391568123257
+      }
     }
   ],
-  "live_snapshot": {
-    "updated_at": "2026-12-23 12:49:49 (UTC+8)",
-    "live_fx_usd": 33.128,
-    "live_nav_index": 160.75833621581847,
-    "live_day_ret": -0.030600430921305932,
-    "live_mtd_ret": -0.058438612022369885,
-    "live_ytd_ret": 0.29853698202701606,
-    "live_total_twr": 0.6075833621581848
-  }
+  "live_snapshot": null
 }
